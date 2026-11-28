@@ -2,5 +2,15 @@
   "name": "OOBE 插件市场",
   "version": 1,
   "description": "由社区维护的 oobexpand 插件清单",
-  "plugins": []
+  "plugins": [
+    {
+      "id": "com.oobe.airport",
+      "name": "机场代理 · Xray",
+      "version": "1.0.0",
+      "author": "OOBE System",
+      "description": "直接改造官方代理页面的机场代理插件。内置 Xray-core（作为宿主 libxray.so），支持 VLESS/VMess/SS/Hysteria2/Trojan，节点管理、订阅导入、测速、Telegram 代理联动。仅 165KB。",
+      "icon": "icons/airport.png",
+      "package": "plugins/com.oobe.airport.oobexpand"
+    }
+  ]
 }
