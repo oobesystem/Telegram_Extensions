@@ -20,6 +20,15 @@
       "description": "聊天输入框里输入 1 自动变成 2，可用开关关闭。",
       "icon": "icons/replace12.png",
       "package": "plugins/replace12.oobexpand"
+    },
+    {
+      "id": "com.oobe.verify",
+      "name": "Hook 验证插件",
+      "author": "OOBE",
+      "version": "1.0.0",
+      "description": "验证所有 hook 回调、assets 解压与 Aliuhook 引擎，日志写在 oobexpand_verify.log。需要 v4 版宿主。",
+      "icon": "icons/verify.png",
+      "package": "plugins/verify.oobexpand"
     }
   ]
 }
