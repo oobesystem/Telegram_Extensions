@@ -11,6 +11,15 @@
       "description": "加载时弹出一个提示，演示扩展的基本结构。",
       "icon": "icons/example.png",
       "package": "plugins/myext.oobexpand"
+    },
+    {
+      "id": "com.oobe.replace12",
+      "name": "数字替换 1→2",
+      "author": "OOBE",
+      "version": "1.0.0",
+      "description": "聊天输入框里输入 1 自动变成 2，可用开关关闭。",
+      "icon": "icons/replace12.png",
+      "package": "plugins/replace12.oobexpand"
     }
   ]
 }
