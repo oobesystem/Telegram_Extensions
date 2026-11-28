@@ -29,6 +29,15 @@
       "description": "验证所有 hook 回调、assets 解压与 Aliuhook 引擎，日志写在 oobexpand_verify.log。需要 v4 版宿主。",
       "icon": "icons/verify.png",
       "package": "plugins/verify.oobexpand"
+    },
+    {
+      "id": "com.oobe.xrayproxy",
+      "name": "Xray 代理",
+      "author": "OOBE",
+      "version": "1.0.0",
+      "description": "基于 Xray-core 的多协议本地 SOCKS5 代理：VLESS/VMess/SS/Hysteria2/Trojan，支持订阅导入、测速和 Telegram 代理联动。内含 44MB xray 二进制，需 v4 版宿主。",
+      "icon": "icons/xray.png",
+      "package": "plugins/com.oobe.xrayproxy.oobexpand"
     }
   ]
 }
