@@ -1,0 +1,16 @@
+{
+  "name": "OOBE 插件市场",
+  "version": 1,
+  "description": "由社区维护的 oobexpand 插件清单",
+  "plugins": [
+    {
+      "id": "com.example.myexpand",
+      "name": "示例插件",
+      "author": "OOBE",
+      "version": "1.0.0",
+      "description": "加载时弹出一个提示，演示扩展的基本结构。",
+      "icon": "icons/example.png",
+      "package": "plugins/myext.oobexpand"
+    }
+  ]
+}
