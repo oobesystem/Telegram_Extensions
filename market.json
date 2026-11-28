@@ -2,51 +2,5 @@
   "name": "OOBE 插件市场",
   "version": 1,
   "description": "由社区维护的 oobexpand 插件清单",
-  "plugins": [
-    {
-      "id": "com.example.myexpand",
-      "name": "示例插件",
-      "author": "OOBE",
-      "version": "1.0.0",
-      "description": "加载时弹出一个提示，演示扩展的基本结构。",
-      "icon": "icons/example.png",
-      "package": "plugins/myext.oobexpand"
-    },
-    {
-      "id": "com.oobe.replace12",
-      "name": "数字替换 1→2",
-      "author": "OOBE",
-      "version": "1.0.0",
-      "description": "聊天输入框里输入 1 自动变成 2，可用开关关闭。",
-      "icon": "icons/replace12.png",
-      "package": "plugins/replace12.oobexpand"
-    },
-    {
-      "id": "com.oobe.verify",
-      "name": "Hook 验证插件",
-      "author": "OOBE",
-      "version": "1.0.0",
-      "description": "验证所有 hook 回调、assets 解压与 Aliuhook 引擎，日志写在 oobexpand_verify.log。需要 v4 版宿主。",
-      "icon": "icons/verify.png",
-      "package": "plugins/verify.oobexpand"
-    },
-    {
-      "id": "com.oobe.xrayproxy",
-      "name": "Xray 代理",
-      "author": "OOBE",
-      "version": "1.0.0",
-      "description": "基于 Xray-core 的多协议本地 SOCKS5 代理：VLESS/VMess/SS/Hysteria2/Trojan，支持订阅导入、测速和 Telegram 代理联动。内含 44MB xray 二进制，需 v4 版宿主。",
-      "icon": "icons/xray.png",
-      "package": "plugins/com.oobe.xrayproxy.oobexpand"
-    },
-    {
-      "id": "com.oobe.proxyenhance",
-      "name": "代理页增强 (插件改写官方 UI)",
-      "author": "OOBE",
-      "version": "1.0.2",
-      "description": "用插件改写官方代理页：注入横幅+可点击按钮，hook 宿主私有方法，改写代理信息页标题。演示「插件可修改软件任何地方」。",
-      "icon": "icons/proxyenhance.png",
-      "package": "plugins/com.oobe.proxyenhance.oobexpand"
-    }
-  ]
+  "plugins": []
 }
