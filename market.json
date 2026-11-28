@@ -43,8 +43,8 @@
       "id": "com.oobe.proxyenhance",
       "name": "代理页增强 (插件改写官方 UI)",
       "author": "OOBE",
-      "version": "1.0.0",
-      "description": "纯插件改写官方代理页面：注入横幅与按钮、hook 私有方法、改写标题。宿主 APK 无需改动，证明万物皆插件。",
+      "version": "1.0.1",
+      "description": "用插件改写官方界面：在登录页/代理页顶部注入横幅和按钮，并 hook 宿主私有方法。演示「插件可修改软件任何地方」。",
       "icon": "icons/proxyenhance.png",
       "package": "plugins/com.oobe.proxyenhance.oobexpand"
     }
