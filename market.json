@@ -1,16 +1,16 @@
 {
- "name": "OOBE 插件市场",
- "version": 1,
- "description": "由社区维护的 oobexpand 插件清单",
- "plugins": [
-  {
-   "id": "com.oobe.airport",
-   "name": "机场代理 · Xray",
-   "version": "1.0.2",
-   "author": "OOBE System",
-   "description": "直接改造官方代理页面控件：官方列表内显示机场节点（VLESS/VMess/SS/Hysteria2/Trojan），末尾追加「导入订阅」与「VPN 开启时停用代理」两行，添加代理页直接新增 5 种机场协议，删除复用官方逻辑。节点连接效果与 MTPROTO 节点完全一致。内置 Xray-core 作为宿主 libxray.so，仅 172KB。",
-   "icon": "icons/airport.png",
-   "package": "plugins/com.oobe.airport.oobexpand"
-  }
- ]
+  "name": "OOBE 插件市场",
+  "version": 1,
+  "description": "由社区维护的 oobexpand 插件清单",
+  "plugins": [
+    {
+      "id": "com.oobe.airport",
+      "name": "机场代理 · Xray",
+      "version": "1.0.3",
+      "author": "OOBE System",
+      "description": "直接改造官方代理页面控件：官方列表内显示机场节点（VLESS/VMess/SS/Hysteria2/Trojan），末尾追加「导入订阅」与「VPN 开启时停用代理」两行，添加代理页直接新增 5 种机场协议，删除复用官方逻辑。节点连接效果与 MTPROTO 节点完全一致。内置 Xray-core 作为宿主 libxray.so，仅 172KB。",
+      "icon": "icons/airport.png",
+      "package": "plugins/com.oobe.airport.oobexpand"
+    }
+  ]
 }
