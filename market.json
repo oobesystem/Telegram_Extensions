@@ -6,9 +6,9 @@
     {
       "id": "com.oobe.airport",
       "name": "机场代理 · Xray",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "OOBE System",
-      "description": "直接改造官方代理页面控件：官方列表内显示机场节点、导入订阅、VPN 开启时停用代理、添加代理页新增 5 种协议、删除复用官方逻辑。修复 Xray DNS 与周期性重启导致的断连（幂等连接）。内置 Xray-core，仅 172KB。",
+      "description": "修复：Xray周期性重启断连、ProxyAddHook卸载泄漏、导入VPN行不可点击；DNS预解析已内置",
       "icon": "icons/com.oobe.airport.png",
       "package": "plugins/com.oobe.airport.oobexpand"
     },
@@ -24,9 +24,9 @@
     {
       "id": "com.oobe.edithistory",
       "name": "消息修改历史",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "装上后持续快照每条消息原文，消息被编辑后保留旧文本，可在设置里查看最近编辑记录",
+      "description": "修复：正确解包LongSparseArray内层消息列表，编辑历史记录恢复正常",
       "icon": "icons/com.oobe.edithistory.png",
       "package": "plugins/com.oobe.edithistory.oobexpand"
     },
@@ -60,27 +60,27 @@
     {
       "id": "com.oobe.hideonline",
       "name": "隐藏在线状态",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "隐藏在线状态：停止上报 online/lastSeen，对方看不到最近上线时间。",
+      "description": "修复：改用原生ignoreSetOnline门控，不再早返回破坏宿主周期任务；开关状态持久化",
       "icon": "icons/com.oobe.hideonline.png",
       "package": "plugins/com.oobe.hideonline.oobexpand"
     },
     {
       "id": "com.oobe.hidetyping",
       "name": "隐藏正在输入",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "不让对方看到我正在输入：拦截所有 typing 状态上报请求。",
+      "description": "修复：开关状态持久化，重启后与界面一致",
       "icon": "icons/com.oobe.hidetyping.png",
       "package": "plugins/com.oobe.hidetyping.oobexpand"
     },
     {
       "id": "com.oobe.stealthread",
       "name": "隐身阅读",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "阅读消息时不发送已读回执，对方看不到已读状态。",
+      "description": "修复：开关状态持久化，重启后与界面一致",
       "icon": "icons/com.oobe.stealthread.png",
       "package": "plugins/com.oobe.stealthread.oobexpand"
     },
@@ -131,10 +131,10 @@
     },
     {
       "id": "com.oobe.nocontacts",
-      "name": "隐藏联系人标签页",
+      "name": "删除联系人标签页",
       "version": "1.0.0",
       "author": "OOBE System",
-      "description": "隐藏主标签栏的联系人 tab，左右滑动也不再出现联系人页",
+      "description": "隐藏主标签栏的联系人 tab",
       "icon": "icons/com.oobe.nocontacts.png",
       "package": "plugins/com.oobe.nocontacts.oobexpand"
     }
