@@ -6,137 +6,182 @@
     {
       "id": "com.oobe.airport",
       "name": "机场代理 · Xray",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "OOBE System",
-      "description": "修复：Xray周期性重启断连、ProxyAddHook卸载泄漏、导入VPN行不可点击；DNS预解析已内置",
+      "description": "Xray代理与节点管理；修复VPN暂停恢复、并发启停、日志上限和HY2配置；旧H2/QUIC明确提示不支持。",
       "icon": "icons/com.oobe.airport.png",
-      "package": "plugins/com.oobe.airport.oobexpand"
+      "package": "plugins/com.oobe.airport.oobexpand",
+      "size": 185829,
+      "sha256": "26ef0bf90d98936bce2b06e1189f795d8fe2d992cd922577bb9327bfdf321031",
+      "icon_sha256": "4904679b7cd1470190db2bc27d959cd0d88c0d06568f561b512ea00f882cc5ae"
     },
     {
       "id": "com.oobe.norecall",
       "name": "防撤回",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
       "description": "消息被撤回时保留原文和列表行，不显示撤回提示。",
       "icon": "icons/com.oobe.norecall.png",
-      "package": "plugins/com.oobe.norecall.oobexpand"
+      "package": "plugins/com.oobe.norecall.oobexpand",
+      "size": 4280,
+      "sha256": "c546b2459ebb6c60da4c9989c99af7c8f2c3edbfe7fd8060d0e4db0c04ebac6f",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.edithistory",
       "name": "消息修改历史",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "OOBE System",
-      "description": "修复：正确解包LongSparseArray内层消息列表，编辑历史记录恢复正常",
+      "description": "记录插件安装启用后的消息修改历史，按账号槽位和用户ID隔离；旧无身份记录保留但不混显。",
       "icon": "icons/com.oobe.edithistory.png",
-      "package": "plugins/com.oobe.edithistory.oobexpand"
+      "package": "plugins/com.oobe.edithistory.oobexpand",
+      "size": 7443,
+      "sha256": "b8b12dc15ddac9102e98ac717bed63f358829709b95e57d97638331eeb5f0d99",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.showuserid",
       "name": "个人主页显示用户ID",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
       "description": "打开别人的个人主页时在用户名下方显示一行 ID: <数字>",
       "icon": "icons/com.oobe.showuserid.png",
-      "package": "plugins/com.oobe.showuserid.oobexpand"
+      "package": "plugins/com.oobe.showuserid.oobexpand",
+      "size": 6167,
+      "sha256": "4df5ed5493bb21c7687ab5755a6c7e58c6a612678e4f9960a131e5dd66a4448a",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.nochannelad",
       "name": "屏蔽频道赞助商广告",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "让聊天/频道里的赞助商广告条不再显示（hook getSponsoredMessagesCount 恒返回 0）。",
+      "description": "在赞助消息插入入口拦截频道广告，避免修改列表计数造成索引不一致。",
       "icon": "icons/com.oobe.nochannelad.png",
-      "package": "plugins/com.oobe.nochannelad.oobexpand"
+      "package": "plugins/com.oobe.nochannelad.oobexpand",
+      "size": 4539,
+      "sha256": "de0ac552630934a179353157aefcd476510fbe043a619b4c41945a0027343692",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.noproxyad",
       "name": "屏蔽代理赞助商广告",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "拦截 MessagesController.isPromoDialog，使对话列表不再显示 UseProxySponsor 代理赞助商推广对话框。",
+      "description": "过滤未加入的代理推广对话副本，保留已加入频道和原始对话列表。",
       "icon": "icons/com.oobe.noproxyad.png",
-      "package": "plugins/com.oobe.noproxyad.oobexpand"
+      "package": "plugins/com.oobe.noproxyad.oobexpand",
+      "size": 4709,
+      "sha256": "9270439d099eaa76bee9e688c0b54f6c102342758ad98bdd33157947c4e3dcf2",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.hideonline",
       "name": "隐藏在线状态",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "OOBE System",
-      "description": "修复：改用原生ignoreSetOnline门控，不再早返回破坏宿主周期任务；开关状态持久化",
+      "description": "仅在在线状态更新期间设置并恢复原生门控，保留宿主周期任务；开关持久化。",
       "icon": "icons/com.oobe.hideonline.png",
-      "package": "plugins/com.oobe.hideonline.oobexpand"
+      "package": "plugins/com.oobe.hideonline.oobexpand",
+      "size": 4603,
+      "sha256": "2e72d8d952323f7358208b56b7b010347ec770fdff289b4ed34dfb9e6f442e1f",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.hidetyping",
       "name": "隐藏正在输入",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "OOBE System",
       "description": "修复：开关状态持久化，重启后与界面一致",
       "icon": "icons/com.oobe.hidetyping.png",
-      "package": "plugins/com.oobe.hidetyping.oobexpand"
+      "package": "plugins/com.oobe.hidetyping.oobexpand",
+      "size": 4479,
+      "sha256": "2dad2ed8fc999eddd565c7e1b44d04559a0d3bfa48ea16bda8993298bf46278d",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.stealthread",
       "name": "隐身阅读",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "OOBE System",
-      "description": "修复：开关状态持久化，重启后与界面一致",
+      "description": "拦截已读回执提交任务，保留本地标记已读入口；开关持久化。",
       "icon": "icons/com.oobe.stealthread.png",
-      "package": "plugins/com.oobe.stealthread.oobexpand"
+      "package": "plugins/com.oobe.stealthread.oobexpand",
+      "size": 4606,
+      "sha256": "5096ff8ef9a93dc73c2d5f9e3cb05ac38a93360bbf121f9cfc16d71cb85f6e02",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.privacyblur",
       "name": "隐私模式",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "切到后台时在聊天界面覆盖模糊遮罩，回到前台自动移除，防止他人窥屏。",
+      "description": "切到后台时添加不透明隐私遮罩，回到前台移除。",
       "icon": "icons/com.oobe.privacyblur.png",
-      "package": "plugins/com.oobe.privacyblur.oobexpand"
+      "package": "plugins/com.oobe.privacyblur.oobexpand",
+      "size": 6122,
+      "sha256": "a0eb375d05a7b87b5bb720e26123910fd15845a1a1f60c130b2ceafd4b529c4f",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.noscreenshot",
       "name": "防截屏",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "移除 Telegram 窗口的 FLAG_SECURE，允许截屏与录屏",
+      "description": "允许窗口截屏与录屏；停用时恢复原有安全标记。",
       "icon": "icons/com.oobe.noscreenshot.png",
-      "package": "plugins/com.oobe.noscreenshot.oobexpand"
+      "package": "plugins/com.oobe.noscreenshot.oobexpand",
+      "size": 5742,
+      "sha256": "4f8d9e16af32015bd10c2b74f4896afaa723a6f43eb3c78a4f5266494a33cbbe",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.fakepremium",
       "name": "本地会员功能",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
       "description": "本地伪装 Premium：仅修改本地 UI 标识与本地高级设置，不改服务端、不联网",
       "icon": "icons/com.oobe.fakepremium.png",
-      "package": "plugins/com.oobe.fakepremium.oobexpand"
+      "package": "plugins/com.oobe.fakepremium.oobexpand",
+      "size": 5063,
+      "sha256": "9af74cf19dbaf88cdcbf62ecc5d0b2db45774f31ec790fecf141282d584ebbc3",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.nostory",
       "name": "删除Story入口",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
       "description": "隐藏对话列表中的 Story 圆圈条入口",
       "icon": "icons/com.oobe.nostory.png",
-      "package": "plugins/com.oobe.nostory.oobexpand"
+      "package": "plugins/com.oobe.nostory.oobexpand",
+      "size": 5446,
+      "sha256": "61defa6382db7223893bfc5613ce9a97e3ebadb5db2eaf186515ecd1e22059e3",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.downloadboost",
       "name": "下载加速",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
-      "description": "多连接分段聚合下载加速：本地提升单文件下载连接数与字节预算（按多连接聚合绕过本地限速，服务端硬限速不受影响）",
+      "description": "调整原生下载并发和字节预算；实际速度受网络与服务端约束。",
       "icon": "icons/com.oobe.downloadboost.png",
-      "package": "plugins/com.oobe.downloadboost.oobexpand"
+      "package": "plugins/com.oobe.downloadboost.oobexpand",
+      "size": 4313,
+      "sha256": "94018cc31349d2464de4f5564fb1718f51193caf27659455ff75419550630ff0",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     },
     {
       "id": "com.oobe.nocontacts",
       "name": "删除联系人标签页",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "OOBE System",
       "description": "隐藏主标签栏的联系人 tab",
       "icon": "icons/com.oobe.nocontacts.png",
-      "package": "plugins/com.oobe.nocontacts.oobexpand"
+      "package": "plugins/com.oobe.nocontacts.oobexpand",
+      "size": 5070,
+      "sha256": "7c310ef168f44d162c14e5106cb4554c7e8d0544400b6ef8111fde76d67e0201",
+      "icon_sha256": "9acbd3b2fd5087119224e7820a52f63160302ac63eb0394825d749c966823de1"
     }
   ]
 }
